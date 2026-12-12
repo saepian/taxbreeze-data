@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "jurisdiction": "KR",
+  "dataVersion": "2026.12.09-1",
+  "lawAsOf": "2026-12-04",
+  "bundle": "kr/2026.12.09-1/kr-taxdata.json",
+  "sig": "kr/2026.12.09-1/kr-taxdata.sig.json",
+  "sha256": "1ab2eed9efb79074e106c213f4f7001ae926233c5ab1382d6617a70031d3f84c",
+  "publishedAt": "2026-12-12T08:47:39Z"
+}
